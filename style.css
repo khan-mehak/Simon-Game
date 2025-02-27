@@ -1,0 +1,121 @@
+body {
+    text-align: center;
+    background-color: aliceblue;    
+}
+
+h2 {
+    font-size: 30px;
+    color: darkslategray;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.box {
+    height: 170px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 40px;
+    margin: 50px 50px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;  
+}
+
+.green {
+    background-color: rgb(40, 103, 94);
+}
+
+.pink {
+    background-color: salmon;
+}
+
+.gray {
+    background-color: rgb(107, 101, 101);
+}
+
+.aquamarine {
+    background-color: aquamarine;
+}
+
+.flash {
+    background-color: white;
+    border: 3px solid black;
+}
+
+.userFlash {
+    background-color: antiquewhite;
+}
+
+.score {
+    color: rebeccapurple;
+    font-size: 40px;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+
+/* For Tablets (width < 1024px) */
+@media (max-width: 1024px) {
+    h2 {
+        font-size: 28px;
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+
+    .box {
+        height: 150px;
+        width: 250px;
+    }
+
+    .score {
+        font-size: 35px;
+    }
+}
+
+/* For Mobile Devices (width < 768px) */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 25px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .container {
+        flex-direction: column; 
+        align-items: center;
+    }
+
+    .box {
+        height: 120px;
+        width: 200px;
+        margin: 10px 0;
+    }
+
+    .score {
+        font-size: 30px;
+    }
+}
+
+/* For Small Phones (width < 480px) */
+@media (max-width: 480px) {
+    h2 {
+        font-size: 22px;
+        margin-top: 8px;
+        margin-bottom: 8px;
+    }
+
+    .box {
+        height: 100px;
+        width: 180px;
+        border-radius: 20px;
+    }
+
+    .score {
+        font-size: 25px;
+    }
+}
