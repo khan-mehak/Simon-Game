@@ -37,6 +37,9 @@ A fun and interactive memory-based game inspired by the classic Simon Game. Play
 - Arrays and sequence generation
 - Game logic and user interaction
 
+DEMO
+https://say-on.netlify.app/
+
 👨‍💻 Author
 Mehak Khan
 
